@@ -1,0 +1,18 @@
+{
+  "name": "Amahaldi",
+  "hindi": "आमाहल्दी",
+  "botanical": "Curcuma amada",
+  "category": "raw-herbs",
+  "image": "amahaldi.jpg",
+  "order": 4,
+  "featured": false,
+  "summary": "Raw herb, supplied to your requirement.",
+  "description": [
+    "Raw amahaldi, supplied to your requirement. Contact us for the grade, quantity and testing you need."
+  ],
+  "specs": {
+    "Form": "Raw herb"
+  },
+  "howToUse": [],
+  "caution": ""
+}

@@ -1,0 +1,44 @@
+{
+  "name": "EVECAP 500 mg",
+  "hindi": "",
+  "category": "formulations",
+  "image": "evecap.jpg",
+  "order": 1,
+  "featured": true,
+  "summary": "Made from a root extract containing natural phyto-estrogen precursors.",
+  "description": [
+    "EVECAP is an Ayurvedic product for women, made from a root extract that contains natural phyto-estrogen precursors."
+  ],
+  "specs": {
+    "Strength": "500 mg",
+    "Drug licence": "MP/25D/14/299"
+  },
+  "howToUse": [],
+  "oldUrl": "Evecap.html",
+  "sections": [
+    {
+      "title": "Traditionally used for",
+      "items": [
+        "Energy and strength",
+        "Everyday digestion",
+        "General wellbeing in women"
+      ]
+    },
+    {
+      "title": "About the ingredients",
+      "items": [
+        "Made from a root extract",
+        "Contains natural phyto-estrogen precursors",
+        "Has natural antioxidant properties"
+      ]
+    }
+  ],
+  "caution": "Ask a qualified doctor before use, especially if you are pregnant, breastfeeding or taking other medicines. It contains plant compounds that can act like estrogen, so check first if you have a hormone-related condition. It may have a mild laxative effect.",
+  "slide": {
+    "order": 3,
+    "image": "slide-evecap.webp",
+    "color": "#F29A9A",
+    "headline": "EVECAP 500 mg",
+    "text": "An Ayurvedic product for women, made from a root extract."
+  }
+}

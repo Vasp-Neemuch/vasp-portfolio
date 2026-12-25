@@ -1,0 +1,24 @@
+{
+  "name": "Raw ashwagandha",
+  "hindi": "अश्वगंधा",
+  "botanical": "Withania somnifera",
+  "category": "raw-herbs",
+  "image": "ashwagandha-root.jpg",
+  "order": 1,
+  "featured": true,
+  "summary": "Dried roots, pre-treated with ultraviolet and infrared light.",
+  "description": [
+    "Whole dried ashwagandha roots. We pre-treat them with ultraviolet and infrared light to remove bacteria and other contamination picked up from the soil during farming, and process them to remove acids, tannins and phenols.",
+    "Supplied in the quantity you need."
+  ],
+  "specs": {
+    "Part used": "Root",
+    "Form": "Whole, dried"
+  },
+  "howToUse": [],
+  "brochure": {
+    "image": "ashwagandha-brochure.jpg",
+    "caption": "VASP ashwagandha pamphlet"
+  },
+  "caution": ""
+}

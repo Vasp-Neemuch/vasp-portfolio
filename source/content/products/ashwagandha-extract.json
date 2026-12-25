@@ -1,0 +1,23 @@
+{
+  "name": "Ashwagandha extract",
+  "hindi": "",
+  "botanical": "Withania somnifera",
+  "category": "powders-extracts",
+  "image": "ashwagandha-extract.jpg",
+  "order": 2,
+  "featured": false,
+  "summary": "Semi-solid extract, to API Part I.",
+  "description": [
+    "A semi-solid extract of ashwagandha, as per the Ayurvedic Pharmacopoeia of India (API), Part I."
+  ],
+  "specs": {
+    "Form": "Semi-solid",
+    "Standard": "API Part I"
+  },
+  "howToUse": [],
+  "brochure": {
+    "image": "ashwagandha-brochure.jpg",
+    "caption": "VASP ashwagandha pamphlet"
+  },
+  "caution": ""
+}

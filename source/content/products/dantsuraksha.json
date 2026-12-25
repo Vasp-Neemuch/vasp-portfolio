@@ -1,0 +1,42 @@
+{
+  "name": "Dantsuraksha",
+  "hindi": "दन्तसुरक्षा",
+  "category": "formulations",
+  "image": "dantsuraksha.jpg",
+  "order": 3,
+  "featured": true,
+  "summary": "A powder for mouth rinsing, made with Anacyclus pyrethrum.",
+  "description": [
+    "Dantsuraksha is a powder you mix with water and use as a daily rinse for teeth, gums and mouth. It is made with Anacyclus pyrethrum."
+  ],
+  "specs": {
+    "Main ingredient": "Anacyclus pyrethrum",
+    "Pack sizes": "100 g bottle; 5 g and 20 g pouches",
+    "FSSAI licence": "11416770000019"
+  },
+  "howToUse": [
+    "Mix 5 g of powder well into 1 litre of water.",
+    "Take a sip, swirl it around your mouth for as long as you can, then spit it out.",
+    "You can repeat this after every meal. Use it at least twice a day."
+  ],
+  "oldUrl": "dantsuraksha.html",
+  "sections": [
+    {
+      "title": "Good to know",
+      "items": [
+        "For daily care of teeth, gums and mouth",
+        "For rinsing only: spit it out after use",
+        "Vegetarian (green dot mark)",
+        "Made in Neemuch by VASP Healthcare"
+      ]
+    }
+  ],
+  "caution": "Ask a qualified doctor before use, especially if you are pregnant, breastfeeding or taking other medicines.",
+  "slide": {
+    "order": 2,
+    "image": "slide-dantsuraksha.webp",
+    "color": "#6FD0D8",
+    "headline": "Rinse, twice a day",
+    "text": "A powder for teeth, gums and mouth."
+  }
+}

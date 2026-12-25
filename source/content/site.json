@@ -1,0 +1,141 @@
+{
+  "company": "VASP Healthcare Limited",
+  "url": "https://vasphealth.com",
+  "phone": "07423 460168",
+  "phoneLink": "+917423460168",
+  "whatsapp": "",
+  "email": "vasp_1977@hotmail.com",
+  "address": "VASP Tower, Near Clock Tower, Neemuch 458 441, Madhya Pradesh",
+  "map": "https://www.google.com/maps/search/?api=1&query=VASP+Healthcare+Ltd+Neemuch",
+  "categories": [
+    {
+      "id": "formulations",
+      "name": "Ayurvedic formulations",
+      "color": "#A3231C"
+    },
+    {
+      "id": "raw-herbs",
+      "name": "Raw herbs",
+      "color": "#0B5D3B"
+    },
+    {
+      "id": "powders-extracts",
+      "name": "Powders and extracts",
+      "color": "#8A5A00"
+    },
+    {
+      "id": "oils",
+      "name": "Oils",
+      "color": "#6B6200"
+    },
+    {
+      "id": "dressings",
+      "name": "Surgical dressings",
+      "color": "#1F5578"
+    }
+  ],
+  "services": [
+    [
+      "Herb and raw material testing",
+      "Send us your raw material and we test it in our own quality control laboratory."
+    ],
+    [
+      "Tissue culture and plantlets",
+      "Medicinal plantlets and seeds for growers."
+    ],
+    [
+      "Ayurvedic manufacturing",
+      "Production units for Ayurvedic medicines."
+    ],
+    [
+      "Export and import",
+      "Agricultural and herbal goods."
+    ],
+    [
+      "Medical consultancy",
+      "Liver transplant, hepatobiliary and kidney care, plus physiotherapy."
+    ],
+    [
+      "Organic product consultancy",
+      "Advice for growers and producers of organic goods."
+    ]
+  ],
+  "otherServices": [
+    "Warehousing",
+    "Dealing in precious metals",
+    "Investment consultancy"
+  ],
+  "licences": [
+    [
+      "Drug licence",
+      "MP/25D/14/299"
+    ],
+    [
+      "GMP certificate",
+      "Drug/14/527"
+    ],
+    [
+      "Industrial registration",
+      "DTIC/NEE/SME/13/331"
+    ],
+    [
+      "Registered pharmacist",
+      "AMC/14/270"
+    ],
+    [
+      "Registered chemist",
+      "AQC/14/331"
+    ],
+    [
+      "Company number (CIN)",
+      "U85100MP2009PLC022318"
+    ]
+  ],
+  "directors": [
+    [
+      "Anoop Chourasiya",
+      "Managing Director"
+    ],
+    [
+      "Sushma Chourasiya",
+      "Director"
+    ],
+    [
+      "Anush Chourasiya",
+      "Director"
+    ],
+    [
+      "Dr. Vishal Chourasiya",
+      "Director"
+    ]
+  ],
+  "welcome": {
+    "headline": "VASP Healthcare Limited",
+    "tagline": "A group of doctors, engineers and chemists",
+    "text": "Herbs, medicines, oils and dressings from Neemuch, tested in our own quality control laboratory.",
+    "image": "slide-vasp.webp"
+  },
+  "newForDays": 60,
+  "questions": [
+    [
+      "How do I order?",
+      "Call or email us with the product name, the quantity and your city. We reply with the price and availability. You can also use the enquiry button on any product page."
+    ],
+    [
+      "Do you deliver to my city?",
+      "Tell us your city and the quantity when you enquire. We will confirm whether we can deliver, how long it takes and what it costs."
+    ],
+    [
+      "What is the minimum quantity?",
+      "It depends on the product. Tell us how much you need and we will confirm if we can supply it."
+    ],
+    [
+      "How do I send a sample for testing?",
+      "Please contact us before you send anything. Tell us what the material is and what you want tested. We will confirm how much to send, how to pack it, the cost and the time it takes."
+    ],
+    [
+      "Should I ask a doctor before using your medicines?",
+      "Yes, especially if you are pregnant, breastfeeding, unwell or taking other medicines. The information on this site does not replace medical advice."
+    ]
+  ]
+}

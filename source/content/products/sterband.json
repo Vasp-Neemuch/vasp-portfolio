@@ -1,0 +1,31 @@
+{
+  "name": "STERBAND bandage",
+  "hindi": "",
+  "category": "dressings",
+  "image": "sterband-front.jpg",
+  "order": 1,
+  "featured": true,
+  "summary": "Sterile bandage, sterilised without chemicals.",
+  "description": [
+    "STERBAND is a bandage sterilised without chemicals and sealed in a single pack. It complies with Schedule F(II)."
+  ],
+  "specs": {
+    "Width": "120 mm",
+    "Length": "4 metres",
+    "Standard": "Schedule F(II)",
+    "Manufacturing licence": "CDSCO-MP/M/MD001422"
+  },
+  "howToUse": [],
+  "sections": [
+    {
+      "title": "Good to know",
+      "items": [
+        "Sterilised without chemicals",
+        "Sealed in a single pack",
+        "Complies with Schedule F(II)",
+        "Check the expiry date on the pack before use"
+      ]
+    }
+  ],
+  "caution": ""
+}

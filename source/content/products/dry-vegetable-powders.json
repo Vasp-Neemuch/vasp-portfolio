@@ -1,0 +1,17 @@
+{
+  "name": "Dry vegetable powders",
+  "hindi": "",
+  "category": "powders-extracts",
+  "image": "",
+  "order": 3,
+  "featured": false,
+  "summary": "Garlic, onion and ginger powder.",
+  "description": [
+    "Dried and powdered garlic, onion and ginger."
+  ],
+  "specs": {
+    "Available": "Garlic, onion, ginger"
+  },
+  "howToUse": [],
+  "caution": ""
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Ashwagandha powder",
+  "hindi": "अश्वगंधा चूर्ण",
+  "botanical": "Withania somnifera",
+  "category": "powders-extracts",
+  "image": "ashwagandha-powder.jpg",
+  "order": 1,
+  "featured": false,
+  "summary": "Cold-pulverised from pre-treated roots, to API Part I.",
+  "description": [
+    "Ashwagandha powder made by cold-pulverising pre-treated herbs, as per the Ayurvedic Pharmacopoeia of India (API), Part I. Ask us about other powdered herbs."
+  ],
+  "specs": {
+    "Process": "Cold pulverised",
+    "Standard": "API Part I"
+  },
+  "howToUse": [],
+  "brochure": {
+    "image": "ashwagandha-brochure.jpg",
+    "caption": "VASP ashwagandha pamphlet"
+  },
+  "caution": ""
+}

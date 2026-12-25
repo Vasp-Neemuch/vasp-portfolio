@@ -1,0 +1,35 @@
+{
+  "name": "Product name",
+  "hindi": "",
+  "botanical": "",
+  "category": "raw-herbs",
+  "image": "my-photo.jpg",
+  "order": 10,
+  "featured": false,
+  "summary": "One sentence for the product card.",
+  "description": [
+    "First paragraph.",
+    "Second paragraph, if you need one."
+  ],
+  "specs": {
+    "Pack size": "100 g"
+  },
+  "howToUse": [],
+  "gallery": [],
+  "videos": [],
+  "sections": [
+    {
+      "title": "Good to know",
+      "items": [
+        "First point",
+        "Second point"
+      ]
+    }
+  ],
+  "brochure": {
+    "image": "",
+    "caption": ""
+  },
+  "caution": "",
+  "added": "2027-01-15"
+}

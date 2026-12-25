@@ -1,0 +1,45 @@
+{
+  "name": "Kann niger seed oil",
+  "hindi": "रामतिल का तेल",
+  "botanical": "Guizotia abyssinica",
+  "category": "oils",
+  "image": "niger-seed-oil.jpg",
+  "order": 1,
+  "featured": true,
+  "summary": "Virgin oil from the first pressing of niger seed.",
+  "description": [
+    "Kann is a pure, natural oil from the first pressing of niger seed, the small black seed of a yellow-flowered crop also known as ramtil."
+  ],
+  "specs": {
+    "Made from": "Niger seed (ramtil)",
+    "Type": "First press, virgin"
+  },
+  "gallery": [
+    {
+      "image": "niger-seed-oil-label.jpg",
+      "caption": "Front and back of the bottle"
+    },
+    {
+      "image": "niger-field.jpg",
+      "caption": "Niger crop in flower"
+    },
+    {
+      "image": "niger-field-rows.jpg",
+      "caption": "Niger growing between trees"
+    }
+  ],
+  "videos": [
+    "https://youtube.com/shorts/SJgmwubGR1Q",
+    "https://youtube.com/shorts/PRAHWnV9Fmg"
+  ],
+  "howToUse": [],
+  "caution": "",
+  "slide": {
+    "order": 1,
+    "image": "slide-niger-seed-oil.webp",
+    "color": "#F5B81F",
+    "headline": "Niger seed oil",
+    "text": "Virgin oil from the first pressing."
+  },
+  "added": "2026-12-24"
+}

@@ -1,0 +1,57 @@
+{
+  "name": "WITHA-X 500 mg",
+  "hindi": "विथाएक्स",
+  "category": "formulations",
+  "image": "witha-x.jpg",
+  "order": 2,
+  "featured": true,
+  "summary": "Capsules of isolated and extracted lactones, including withanine and somniferine.",
+  "description": [
+    "WITHA-X is an Ayurvedic capsule made with isolated and extracted lactones."
+  ],
+  "specs": {
+    "Strength": "500 mg",
+    "Strip": "10 capsules",
+    "Box": "5 strips (50 capsules)"
+  },
+  "howToUse": [],
+  "oldUrl": "withax.html",
+  "sections": [
+    {
+      "title": "Traditionally used for",
+      "items": [
+        "Everyday stress and relaxation",
+        "General strength and vitality"
+      ]
+    },
+    {
+      "title": "What it contains",
+      "items": [
+        "Withanine",
+        "Withaninine",
+        "Somniferine",
+        "Tropeltigloate",
+        "Somniferinine",
+        "Somninine",
+        "Visamine",
+        "Withasomine"
+      ]
+    },
+    {
+      "title": "Packing",
+      "items": [
+        "Each strip holds 10 capsules in a PVC tray sealed with aluminium foil, to protect them from moisture in storage and transport.",
+        "Each strip comes in its own envelope, and 5 envelopes make one box.",
+        "Press the tray to release a capsule."
+      ]
+    }
+  ],
+  "caution": "Ask a qualified doctor before use, especially if you are pregnant, breastfeeding or taking other medicines. It can have a sedative and diuretic effect, so do not drive or use machinery until you know how it affects you.",
+  "slide": {
+    "order": 4,
+    "image": "slide-witha-x.webp",
+    "color": "#C5D86D",
+    "headline": "WITHA-X 500 mg",
+    "text": "Ayurvedic capsules, 10 to a strip."
+  }
+}
